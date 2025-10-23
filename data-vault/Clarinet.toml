@@ -1,0 +1,11 @@
+[project]
+name = "data-vault"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.personal-data]
+path = "contracts/personal-data.clar"
+depends_on = []
